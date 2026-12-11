@@ -38,6 +38,4 @@ The SQL queries are in `queries.sql`.
 - The Docker database volume is recreated if a completely fresh schema is needed.
 - Docker is the recommended run method; PostgreSQL may also be used directly if environment variables are set.
 
-## What I would improve next
-
-Add database-backed integration tests, request logging and tracing, authentication, migrations, idempotency for transfer creation, and pagination for transfer lists.
+## 
